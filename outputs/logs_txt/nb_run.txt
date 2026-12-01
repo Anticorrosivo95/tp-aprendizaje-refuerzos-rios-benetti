@@ -1,0 +1,2 @@
+ejecutado notebooks/01_exploracion.ipynb
+ejecutado notebooks/02_resultados.ipynb
